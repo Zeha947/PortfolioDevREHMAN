@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio TP5 - BUT MMI</title>
+    <link rel="stylesheet" href="TP5.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="TP1.html">TP1</a>
+            <a href="TP2.html">TP2</a>
+            <a href="TP3.html">TP3</a>
+            <a href="TP4.html">TP4</a>
+            <a href="TP5.html">TP5</a>
+            <a href="TP6.html">TP6</a>
+            <a href="TP7.html">TP7</a>
+            <a href="TP8.html">TP8</a>
+        </div>
+    </nav>
+<main class="portfolio-wrapper">
+    <header class="main-header">
+        <h1>TP5</h1>
+        <p class="subtitle">Ergonomie & Effets Visuels</p>
+    </header>
+
+    <section class="tp-section">
+        <article class="analysis-card">
+            <h2>Analyse de l'Exercice 1 : Navigation et Scroll Interactif</h2>
+            <div class="analysis-content">
+                <p><strong>Connaissances mises en jeu :</strong> Cet exercice mobilise des compétences en positionnement fixe pour le menu, en gestion du défilement fluide via CSS (<code>scroll-behavior: smooth</code>) et en manipulation du DOM avec JavaScript pour le bouton de retour en haut.</p>
+                <p><strong>Difficulté :</strong> <span class="badge easy">Facile</span>. La structure est logique, bien que la gestion des ancres demande une attention particulière à la hiérarchie des IDs.</p>
+                <p><strong>Intérêt pédagogique :</strong> Ca permet d'apprendre à rendre la navigation sur une page longue plus agréable et intuitive.</p>
+                <p><strong>Qualité du résultat :</strong> Le rendu est propre et fonctionnel. L'utilisation d'un code couleur distinct pour chaque paragraphe renforce la clarté visuelle.</p>
+            </div>
+        </article>
+
+        <div class="exercise-white-box" id="render-ex1">
+            <ul class="fixed-menu-ex1">
+                <li><a href="#paragraphe1">Paragraphe 1</a></li>
+                <li><a href="#paragraphe2">Paragraphe 2</a></li>
+                <li><a href="#paragraphe3">Paragraphe 3</a></li>
+            </ul>
+
+            <div id="paragraphe1" class="bloc-ex1">
+                <h2>Paragraphe 1</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ac felis enim. Aenean varius augue nec leo viverra non eleifend neque interdum. Curabitur pretium dictum tortor, eget malesuada purus convallis sed. Morbi eget accumsan sapien. Phasellus ornare lacinia magna, et placerat justo dapibus at. Donec eleifend porttitor augue ut egestas. Vivamus porta aliquet lectus, vel fermentum diam consequat vel. Etiam pulvinar dignissim orci, non dapibus lectus fringilla a. Donec ligula dolor, fringilla nec porttitor nec, ultricies a purus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus et massa at massa euismod faucibus non at risus. Curabitur sed nunc juste. Sed sed juste lorem. Vestibulum ante ipsum primis in faucibus orci lunctus et ultrices posuere cubilia Curae; Pellentesque a bibendum diam. Morbi in juste est. Aenean elit turpis, molestie ut facilisis sed, congue non dui.
+                    <br /><br />
+                    Morbi vel enim nisi, convallis pharetra ligula. Nunc mauris dui, pharetra non tempus ac, tincidunt quis est. Fusce nec metus vitae nulla fringilla convallis. Fusce vitae nulla ligula. Quisque convallis turpis orci, a adipiscing sem. Duis odio elit, vehicula et porttitor at, gravida non ante. Aliquam eu dignissim velit. Curabitur neque leo, pharetra vel rutrum id, convallis a ligula. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque magna dui, condimentum non placerat ut, commodo nec nunc. Nullam et elit felis. Nullam vel nulla non turpis iaculis tincidunt dapibus sit amet turpis. Proin id lectus iaculis turpis vestibulum pharetra ut et velit. Pellentesque metus dolor, cursus non commodo at, tempus et libero. Quisque nisi enim, ultrices ultricies cursus in, volutpat sed orci. Quisque vel tempor libero.
+                    <br /><br />
+                    Maecenas commodo elit non neque lobortis congue ornare ac libero. Phasellus a imperdiet lorem. Donec posuere hendrerit fringilla. In lacus urna, vehicula ut bibendum eu, dictum in turpis. Maecenas viverra consectetur est nec cursus. Aliquam eu gravida urna. Curabitur a leo ut metus viverra auctor vitae id turpis. Quisque erat quam, egestas sed euismod et, tristique vitae sem. Etiam varius dui at est aliquam pharetra. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus eget leo magna, molestie vestibulum nulla. Etiam rutrum accumsan dignissim. Sed dictum convallis orci in lacinia.
+                </p>
+            </div>
+
+            <div id="paragraphe2" class="bloc-ex1">
+                <h2>Paragraphe 2</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ac felis enim. Aenean varius augue nec leo viverra non eleifend neque interdum. Curabitur pretium dictum tortor, eget malesuada purus convallis sed. Morbi eget accumsan sapien. Phasellus ornare lacinia magna, et placerat justo dapibus at. Donec eleifend porttitor augue ut egestas. Vivamus porta aliquet lectus, vel fermentum diam consequat vel. Etiam pulvinar dignissim orci, non dapibus lectus fringilla a. Donec ligula dolor, fringilla nec porttitor nec, ultricies a purus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus et massa at massa euismod faucibus non at risus. Curabitur sed nunc juste. Sed sed juste lorem. Vestibulum ante ipsum primis in faucibus orci lunctus et ultrices posuere cubilia Curae; Pellentesque a bibendum diam. Morbi in juste est. Aenean elit turpis, molestie ut facilisis sed, congue non dui.
+                    <br /><br />
+                    In hac habitasse platea dictumst. Sed et lunctus mi. Maecenas non purus leo, vitae gravida purus. Duis feugiat nisi accumsan dolor vestibulum interdum quis a enim. Fusce lunctus, ligula et aliquam viverra, leo risus hendrerit risus, vitae suscipit quam augue sed erat. Aliquam massa dolor, ultrices vel scelerisque at, accumsan at lectus. Vestibulum ac ornare libero. Integer metus elit, sodales in blandit at, laoreet vitae dui. Phasellus bibendum lunctus arcu, eget laoreet risus facilisis id. Cras vehicula, magna quis volutpat aliquet, est risus commodo nunc, eu egestas neque libero a dui. Nam dolor nunc, condimentum nec sollicitudin ac, lacinia nec nunc. Nam a nunc ac augue lobortis molestie. Ut et elit at tellus imperdiet porta. Vivamus ut velit eget mi lacinia faucibus sit amet non elit. Duis posuere dui eu sem commodo consequat. Praesent condimentum scelerisque sapien, nec fermentum dui eleifend vel. Cras pretium suscipit volutpat. Etiam tempus, libero interdum condimentum condimentum, nunc leo consectetur diam, vel rutrum erat orci vel nisl. Aenean condimentum condimentum tellus, vitae adipiscing metus tristique ac. Nulla facilisi.
+                    <br /><br />
+                    Morbi vel enim nisi, convallis pharetra ligula. Nunc mauris dui, pharetra non tempus ac, tincidunt quis est. Fusce nec metus vitae nulla fringilla convallis. Fusce vitae nulla ligula. Quisque convallis turpis orci, a adipiscing sem. Duis odio elit, vehicula et porttitor at, gravida non ante. Aliquam eu dignissim velit. Curabitur neque leo, pharetra vel rutrum id, convallis a ligula. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque magna dui, condimentum non placerat ut, commodo nec nunc. Nullam et elit felis. Nullam vel nulla non turpis iaculis tincidunt dapibus sit amet turpis. Proin id lectus iaculis turpis vestibulum pharetra ut et velit. Pellentesque metus dolor, cursus non commodo at, tempus et libero. Quisque nisi enim, ultrices ultricies cursus in, volutpat sed orci. Quisque vel tempor libero.
+                </p>
+            </div>
+
+            <div id="paragraphe3" class="bloc-ex1">
+                <h2>Paragraphe 3</h2>
+                <p>
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nulla ac felis enim. Aenean varius augue nec leo viverra non eleifend neque interdum. Curabitur pretium dictum tortor, eget malesuada purus convallis sed. Morbi eget accumsan sapien. Phasellus ornare lacinia magna, et placerat justo dapibus at. Donec eleifend porttitor augue ut egestas. Vivamus porta aliquet lectus, vel fermentum diam consequat vel. Etiam pulvinar dignissim orci, non dapibus lectus fringilla a. Donec ligula dolor, fringilla nec porttitor nec, ultricies a purus. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Phasellus et massa at massa euismod faucibus non at risus. Curabitur sed nunc juste. Sed sed juste lorem. Vestibulum ante ipsum primis in faucibus orci lunctus et ultrices posuere cubilia Curae; Pellentesque a bibendum diam. Morbi in juste est. Aenean elit turpis, molestie ut facilisis sed, congue non dui.
+                    <br /><br />
+                    In hac habitasse platea dictumst. Sed et lunctus mi. Maecenas non purus leo, vitae gravida purus. Duis feugiat nisi accumsan dolor vestibulum interdum quis a enim. Fusce lunctus, ligula et aliquam viverra, leo risus hendrerit risus, vitae suscipit quam augue sed erat. Aliquam massa dolor, ultrices vel scelerisque at, accumsan at lectus. Vestibulum ac ornare libero. Integer metus elit, sodales in blandit at, laoreet vitae dui. Phasellus bibendum lunctus arcu, eget laoreet risus facilisis id. Cras vehicula, magna quis volutpat aliquet, est risus commodo nunc, eu egestas neque libero a dui. Nam dolor nunc, condimentum nec sollicitudin ac, lacinia nec nunc. Nam a nunc ac augue lobortis molestie. Ut et elit at tellus imperdiet porta. Vivamus ut velit eget mi lacinia faucibus sit amet non elit. Duis posuere dui eu sem commodo consequat. Praesent condimentum scelerisque sapien, nec fermentum dui eleifend vel. Cras pretium suscipit volutpat. Etiam tempus, libero interdum condimentum condimentum, nunc leo consectetur diam, vel rutrum erat orci vel nisl. Aenean condimentum condimentum tellus, vitae adipiscing metus tristique ac. Nulla facilisi.
+                    <br /><br />
+                    Morbi vel enim nisi, convallis pharetra ligula. Nunc mauris dui, pharetra non tempus ac, tincidunt quis est. Fusce nec metus vitae nulla fringilla convallis. Fusce vitae nulla ligula. Quisque convallis turpis orci, a adipiscing sem. Duis odio elit, vehicula et porttitor at, gravida non ante. Aliquam eu dignissim velit. Curabitur neque leo, pharetra vel rutrum id, convallis a ligula. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Pellentesque habitant morbi tristique senectus et netus et malesuada fames ac turpis egestas. Pellentesque magna dui, condimentum non placerat ut, commodo nec nunc. Nullam et elit felis. Nullam vel nulla non turpis iaculis tincidunt dapibus sit amet turpis. Proin id lectus iaculis turpis vestibulum pharetra ut et velit. Pellentesque metus dolor, cursus non commodo at, tempus et libero. Quisque nisi enim, ultrices ultricies cursus in, volutpat sed orci. Quisque vel tempor libero.
+                    <br /><br />
+                    Pellentesque sed orci tortor. Nam tincidunt purus in dui sollicitudin egestas. Curabitur laoreet, nisl id dapibus iaculis, odio neque ornare erat, sit amet tincidunt massa mi scelerisque risus. In iaculis urna et diam imperdiet cursus. Quisque imperdiet eros non nisi gravida euismod lobortis ipsum pellentesque. Aenean suscipit sem sed eros ultricies viverra rutrum ligula ornare. Phasellus ac faucibus juste. Cum sociis natoque penatibus et magnis dis parturient montes, nascetur ridiculus mus. Vivamus non laoreet orci. Fusce vestibulum tincidunt velit, eu tincidunt nunc convallis id. Aliquam erat volutpat. Suspendisse massa diam, egestas ut pellentesque sed, sodales sit amet erat. Proin eget lacus juste. Fusce eu lorem ut velit ultrices ultricies. Cras nec juste elit, sed scelerisque risus.
+                    <br /><br />
+                    Maecenas commodo elit non neque lobortis congue ornare ac libero. Phasellus a imperdiet lorem. Donec posuere hendrerit fringilla. In lacus urna, vehicula ut bibendum eu, dictum in turpis. Maecenas viverra consectetur est nec cursus. Aliquam eu gravida urna. Curabitur a leo ut metus viverra auctor vitae id turpis. Quisque erat quam, egestas sed euismod et, tristique vitae sem. Etiam varius dui at est aliquam pharetra. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Vivamus eget leo magna, molestie vestibulum nulla. Etiam rutrum accumsan dignissim. Sed dictum convallis orci in lacinia.
+                </p>
+                <a href="#" class="btn-retour-top">⬆ Retour en haut</a>
+            </div>
+        </div>
+    </section>
+
+    <hr class="separator">
+
+    <section class="tp-section">
+        <article class="analysis-card">
+            <h2>Analyse de l'Exercice 6 : Effet Parallaxe Immersif</h2>
+            <div class="analysis-content">
+                <p><strong>Connaissances mises en jeu :</strong> Mise en œuvre de l'effet parallaxe via la propriété <code>background-attachment: fixed</code>. Utilisation de <code>background-size: cover</code> pour assurer la réactivité des images.</p>
+                <p><strong>Difficulté :</strong> <span class="badge easy">Facile</span>. L'effet est puissant mais repose sur une syntaxe CSS simple et élégante.</p>
+                <p><strong>Intérêt pédagogique :</strong> Utile pour comprendre comment dynamiser un contenu textuel long par des pauses visuelles fortes.</p>
+                <p><strong>Qualité du résultat :</strong> Le code est minimaliste et l'effet visuel est parfaitement fluide sur desktop.</p>
+            </div>
+        </article>
+
+        <div class="exercise-white-box" id="render-ex6">
+            <section class="para-text">
+                <h1>Lorem Ipsum</h1>
+                <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+            </section>
+
+            <div class="para-img img-1"></div>
+
+            <section class="para-text">
+                <p>Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est lborum.</p>
+                <p>Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.</p>
+            </section>
+
+            <div class="para-img img-2"></div>
+
+            <section class="para-text">
+                <p>Nemo enim ipsam voluptatem quia voluptas sit aspernatur aut odit aut fugit, sed quia consequuntur magni dolores eos qui ratione voluptatem sequi nesciunt. Neque porro quisquam est, qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit.</p>
+            </section>
+        </div>
+    </section>
+</main>
+
+<script>
+    /* Integration de exercice1.js */
+    const boutonRetour = document.querySelector('.btn-retour-top');
+    boutonRetour.addEventListener('click', function(event) {
+        event.preventDefault();
+        window.scrollTo({
+            top: 0,
+            behavior: 'smooth'
+        });
+    });
+</script>
+
+</body>
+</html>

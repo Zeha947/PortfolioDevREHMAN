@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio TP3 - Responsive Design & Media Queries</title>
+    <link rel="stylesheet" href="TP3.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="TP1.html">TP1</a>
+            <a href="TP2.html">TP2</a>
+            <a href="TP3.html">TP3</a>
+            <a href="TP4.html">TP4</a>
+            <a href="TP5.html">TP5</a>
+            <a href="TP6.html">TP6</a>
+            <a href="TP7.html">TP7</a>
+            <a href="TP8.html">TP8</a>
+        </div>
+    </nav>
+<main class="portfolio-wrapper">
+    
+    <header class="main-header">
+        <h1>TP3</h1>
+        <p class="subtitle">Responsive Design & Media Queries</p>
+    </header>
+
+    <section class="analysis-card">
+        <h2>Analyse de l'Exercice 1 : Rectangles Adaptatifs</h2>
+        <div class="analysis-content">
+            <p><strong>Connaissances mises en jeu :</strong> L'exercice est une introduction fondamentale aux Media Queries. Il s'agit de modifier les propriétés d'un élément (ici la couleur de fond) en fonction de la largeur du viewport. On utilise les points de rupture (breakpoints) à 960px et 480px.</p>
+            <p><strong>Difficulté :</strong> <span class="difficulty easy">Très Facile</span> Si la condition de largeur est remplie, le style s'applique.</p>
+            <p><strong>Intérêt pédagogique :</strong> L'exercice permet de comprendre comment le CSS réagit dynamiquement à la taille de l'écran est le premier pas vers l'accessibilité mobile.</p>
+            <p><strong>Qualité du résultat :</strong> Le code est bon et parfaitement fonctionnel. Le passage du bleu au jaune, puis au rouge, permet de valider instantanément le bon fonctionnement des règles CSS.</p>
+        </div>
+    </section>
+
+    <div class="exercise-container">
+        <div id="tp3-ex1">
+            <div class="rectangle"></div>
+        </div>
+    </div>
+
+    <hr class="separator">
+
+    <section class="analysis-card">
+        <h2>Analyse de l'Exercice 2 : Mise en page Mobile-Ready</h2>
+        <div class="analysis-content">
+            <p><strong>Connaissances mises en jeu :</strong> Ici, le Responsive Design est appliqué à une structure complète. On combine CSS Grid pour la grille principale et le footer, avec des Media Queries pour réorganiser le layout. Le passage de 3 colonnes à 2, puis à 1 seule colonne sur mobile, est l'aspect central de l'exercice.</p>
+            <p><strong>Difficulté :</strong> <span class="difficulty easy">Facile</span>. La structure Grid simplifie la réorganisation des éléments par rapport aux anciennes méthodes (floats).</p>
+            <p><strong>Intérêt pédagogique :</strong> C'est un cas concret de mise en page "desktop-first". L'exercice permet de pratiquer la gestion des espacements (`gap`) et des arrondis de bordure de manière cohérente sur l'ensemble du document.</p>
+            <p><strong>Qualité du résultat :</strong> Le code est propre et bien organisé. L'utilisation de variables de couleurs (cyan, magenta) et de classes réutilisables (`.box`) rend le code maintenable. L'aspect fonctionnel est impeccable sur tous les formats d'écran.</p>
+        </div>
+    </section>
+
+    <div class="exercise-container">
+        <div id="tp3-ex2">
+            <div id="container-ex2">
+                <header class="header-ex2">
+                    <h1>Salutantibus vitae</h1>
+                </header>
+
+                <main class="grid-middle">
+                    <div class="box cyan">Quisque ut dolor gravida, placerat libero vel, euismod. Tityre, tu patulae recubans sub tegmine fagi. Phasellus laoreet lorem vel dolor tempus vehicula.</div>
+                    <div class="box cyan">Excepteur sint obcaecat cupiditat non proident culpa. Quam temere in vitiis, legem sancimus haerentia. Quam diu etiam furor iste tuus nos eludet?</div>
+                    <div class="box cyan">Morbi fringilla convallis sapien, id pulvinar odio volutpat. Excepteur sint obcaecat cupiditat non proident culpa.</div>
+                    <div class="box cyan">Ab illo tempore, ab est sed immemorabili. Inmensae subtilitatis, obscuris et malesuada fames. A communi observantia non est recedendum.</div>
+                    <div class="box cyan">Vivamus sagittis lacus vel augue laoreet rutrum faucibus. Morbi odio eros, volutpat ut pharetra vitae, lobortis sed ni.</div>
+                    <div class="box cyan">A communi observantia non est recedendum. Ambitioni dedisse scripsisse iudicaretur. Praeterea iter est quasdam res quas ex communi.</div>
+                </main>
+
+                <footer class="bottom-section">
+                    <div class="box magenta">Nihil hic munitissimus habendi senatus locus, nihil horum? Quam temere in vitiis, legem sancimus haerentia.</div>
+                    <div class="box magenta">Nec dubitamus multa iter quae et nos invenerat. Lorem ipsum dolor sit amet.</div>
+                </footer>
+            </div>
+        </div>
+    </div>
+</main>
+
+</body>
+</html>

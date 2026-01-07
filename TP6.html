@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio TP6 - BUT MMI</title>
+    <link href="https://fonts.googleapis.com/css2?family=Bangers&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="TP6.css" />
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <a href="index.html" class="active">Accueil</a>
+            <a href="TP1.html">TP1</a>
+            <a href="TP2.html">TP2</a>
+            <a href="TP3.html">TP3</a>
+            <a href="TP4.html">TP4</a>
+            <a href="TP5.html">TP5</a>
+            <a href="TP6.html">TP6</a>
+            <a href="TP7.html">TP7</a>
+            <a href="TP8.html">TP8</a>
+        </div>
+    </nav>
+<main class="portfolio-wrapper">
+    <header class="main-header">
+        <h1>TP6</h1>
+        <p class="subtitle">Animations & Micro-interactions</p>
+    </header>
+
+    <section class="tp-section">
+        <article class="analysis-card">
+            <h2>Analyse de l'Exercice 1 : Rideau au Hover</h2>
+            <div class="analysis-content">
+                <p><strong>Connaissances mises en jeu :</strong> Cet exercice se concentre sur les transitions CSS avancées. Il utilise la propriété <code>transform: scaleX()</code> couplée à un <code>transform-origin</code> positionné à gauche pour créer un effet d'ouverture de rideau. L'utilisation d'une courbe de Bézier personnalisée (<code>cubic-bezier</code>) permet d'obtenir un mouvement fluide et organique.</p>
+                <p><strong>Difficulté :</strong> <span class="badge easy">Facile</span>. Le concept est simple mais demande de bien comprendre l'origine des transformations pour éviter que le rideau ne se réduise vers le centre.</p>
+                <p><strong>Intérêt pédagogique :</strong> Pertinent pour apprendre à créer des micro-interactions élégantes qui incitent l'utilisateur à l'action sans alourdir l'interface.</p>
+                <p><strong>Qualité du résultat :</strong> Le code est minimaliste et l'effet visuel est très satisfaisant. La structure HTML est légère, ce qui facilite son intégration dans n'importe quel projet.</p>
+            </div>
+        </article>
+
+        <div class="exercise-white-box">
+            <h1 class="ex-title-internal">Exercice 1 – Rideau au Hover</h1>
+            <div class="container-ex1">
+                <img src="back.jpg" alt="Image">
+                <div class="curtain"></div>
+            </div>
+        </div>
+    </section>
+
+    <hr class="separator">
+
+    <section class="tp-section">
+        <article class="analysis-card">
+            <h2>Analyse de l'Exercice 5 : Bannière Animée One Piece</h2>
+            <div class="analysis-content">
+                <p><strong>Connaissances mises en jeu :</strong> L'exercice combine le layout Flexbox, l'importation de polices Google (Bangers), et une synergie entre JavaScript et CSS. Le script déclenche l'ajout de classes (<code>is-visible</code>, <code>shine-effect</code>) après un délai, ce qui permet de séquencer les animations d'entrée du logo, du texte et du bouton.</p>
+                <p><strong>Difficulté :</strong> <span class="badge medium">Moyen</span>. La gestion des délais (<code>transition-delay</code>) et des transformations complexes comme <code>skewX</code> et <code>rotate</code> demande une bonne vision d'ensemble de la timeline de l'animation.</p>
+                <p><strong>Intérêt pédagogique :</strong> Excellent pour comprendre la réalisation de publicités web ou de bannières promotionnelles modernes qui doivent capter l'attention par des effets de brillance (pseudo-éléments <code>::after</code>) et des mouvements dynamiques.</p>
+                <p><strong>Qualité du résultat :</strong> Le rendu est très pro. L'effet de "shine" qui traverse la bannière apporte une finition haut de gamme, et l'usage des variables CSS (<code>:root</code>) rend la charte graphique facilement modifiable.</p>
+            </div>
+        </article>
+
+        <div class="exercise-white-box">
+            <div class="banner">
+                <div class="banner-bg"></div>
+                <div class="banner-img">
+                    <img src="OP.png" alt="Logo One Piece">
+                </div>
+                <div class="banner-content">
+                    <span class="text-top">宝物があなたを待っています</span>
+                    <span class="text-main">ONE PIECE IS REAAAAAL</span>
+                </div>
+                <div class="banner-cta">JOIN THE CREW</div>
+            </div>
+        </div>
+    </section>
+</main>
+
+<script>
+    /* Intégration de exercice5.js */
+    window.addEventListener("DOMContentLoaded", () => {
+        const banner = document.querySelector(".banner");
+        setTimeout(() => {
+            banner.classList.add("is-visible");
+        }, 300);
+        setTimeout(() => {
+            banner.classList.add("shine-effect");
+        }, 1800);
+    });
+</script>
+
+</body>
+</html>
